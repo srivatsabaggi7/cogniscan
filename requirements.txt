@@ -1,0 +1,15 @@
+langchain
+langchain-classic
+langchain-openai
+langchain-community
+langchain-groq
+ddgs
+streamlit
+python-dotenv
+duckduckgo-search
+beautifulsoup4
+requests
+duckdb
+wikipedia
+numexpr
+pypdf
